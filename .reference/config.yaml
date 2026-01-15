@@ -1,0 +1,33 @@
+# Blog Workflow Configuration
+# API credentials are stored separately in ~/.config/blog-workflow/
+
+workflow:
+  name: "blog-content-generator"
+  version: "1.0.0"
+
+defaults:
+  language: "ko"
+  max_results: 10
+
+paths:
+  raw: ".reference/raw"
+  insights: ".reference/insights"
+  research: ".reference/research"
+  outlines: ".reference/outlines"
+  drafts: ".reference/drafts"
+
+sources:
+  youtube:
+    enabled: true
+    channels_file: ".reference/channels.yaml"
+  rss:
+    enabled: true
+    feeds: []
+  webpage:
+    enabled: true
+  notion:
+    enabled: false  # Requires API setup
+  gdocs:
+    enabled: false  # Requires API setup
+  local:
+    enabled: true

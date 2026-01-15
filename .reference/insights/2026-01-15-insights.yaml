@@ -1,0 +1,48 @@
+extracted_at: "2026-01-15T10:00:00Z"
+source_refs:
+  - source_type: "webpage"
+    source_id: "techcrunch-com_8bb0f0ec1be7"
+    title: "Snowflake announces its intent to buy observability platform Observe | TechCrunch"
+    url: "https://techcrunch.com/2026/01/08/snowflake-announces-its-intent-to-buy-observability-platform-observe/"
+
+insights:
+  - id: "insight-001"
+    status: "pending"
+    title: "AI 에이전트 시대의 데이터 관측성(Observability) 중요성 부각"
+    signal: "Snowflake가 AI 에이전트가 생성하는 방대한 데이터량을 처리하기 위해 Observe를 인수. 텔레메트리 데이터(로그, 메트릭, 트레이스)의 통합 관리 필요성 증가"
+    potential_angle: "AI 에이전트 운영 시대에 기업들이 직면하는 데이터 모니터링 과제와 해결 방안 - 왜 기존 관측성 도구로는 부족한가"
+    confidence: "high"
+    tags: ["AI", "observability", "data-infrastructure", "enterprise"]
+
+  - id: "insight-002"
+    status: "pending"
+    title: "데이터 플랫폼 기업들의 통합(Consolidation) 가속화"
+    signal: "2025년 데이터 산업의 통합 물결이 2026년에도 지속. Snowflake는 Crunchy Data, Datavolo, Select Star 등 AI 관련 기업들을 연달아 인수"
+    potential_angle: "AI 시대 one-stop-shop 데이터 플랫폼 경쟁 - 기업들이 통합 플랫폼을 선호하는 이유와 시장 재편 전망"
+    confidence: "high"
+    tags: ["M&A", "data-platform", "market-trend", "consolidation"]
+
+  - id: "insight-003"
+    status: "pending"
+    title: "오픈 표준 기반 데이터 아키텍처의 전략적 선택"
+    signal: "Apache Iceberg와 OpenTelemetry 아키텍처 기반의 통합 텔레메트리 데이터 프레임워크 구축"
+    potential_angle: "오픈소스 표준(Apache Iceberg, OpenTelemetry)이 엔터프라이즈 데이터 전략의 핵심이 되는 이유 - 벤더 종속성 탈피와 상호운용성"
+    confidence: "medium"
+    tags: ["open-source", "Apache-Iceberg", "OpenTelemetry", "data-architecture"]
+
+  - id: "insight-004"
+    status: "pending"
+    title: "VC 인큐베이션 모델과 전략적 인수의 연결고리"
+    signal: "Sutter Hill Ventures에서 인큐베이션된 Snowflake와 Observe가 결국 합병. Observe CEO가 이미 Snowflake 이사회 멤버였음"
+    potential_angle: "실리콘밸리 VC의 인큐베이션 전략 - 포트폴리오 기업 간 시너지 창출과 전략적 M&A 설계"
+    confidence: "medium"
+    tags: ["venture-capital", "startup-ecosystem", "M&A-strategy", "incubation"]
+
+  - id: "insight-005"
+    status: "selected"
+    selected_at: "2026-01-15T06:35:00Z"
+    title: "10억 달러 규모 데이터 인프라 인수의 시대"
+    signal: "Observe 인수가 약 10억 달러로 Snowflake 역대 최대 규모. 2022년 Streamlit 인수(8억 달러)를 넘어섬"
+    potential_angle: "데이터 인프라 스타트업의 가치 평가 기준 변화 - AI 시대에 10억 달러 이상 가치를 인정받는 조건은 무엇인가"
+    confidence: "medium"
+    tags: ["valuation", "data-infrastructure", "billion-dollar-deals", "startup-exit"]

@@ -1,0 +1,226 @@
+source_type: webpage
+source_id: techcrunch-com_8bb0f0ec1be7
+title: Snowflake announces its intent to buy observability platform Observe | TechCrunch
+url: https://techcrunch.com/2026/01/08/snowflake-announces-its-intent-to-buy-observability-platform-observe/
+collected_at: '2026-01-15T06:32:51.542781Z'
+published_at: '2026-01-08T17:00:49+00:00'
+content:
+  text: 'Snowflake plans to acquire Observe, an observability platform that has been
+    built on Snowflake’s databases from day one. (Observability platforms help companies
+    monitor their software systems and data for performance issues and bugs.)
+
+    The cloud data company announced it signed a definitive agreement to acquire Observe,
+    subject to regulatory approval, on January 8. Snowflake will integrate Observe’s
+    product into its own to give customers a unified place to collect and store their
+    telemetry data (logs, metrics, and traces from software systems) and better spot
+    potential bugs and issues in their data and software.
+
+    Observe was founded in 2017 by Jacob Leverich, Jonathan Trevor, and Ang Li and
+    launched its first observability product built on a centralized Snowflake database
+    in 2018. The company was incubated at Sutter Hill Ventures and has since
+
+    raised $316 million in venture capital
+
+    from firms including Snowflake Ventures, Sutter Hill Ventures, and Madrona, among
+    others.
+
+    Notably, both Snowflake and Observe were incubated at Sutter Hill Ventures, with
+    Sutter Hill managing director Mike Speiser serving as Snowflake’s founding CEO
+    from 2012 to 2014.
+
+    Jeremy Burton, the current CEO of Observe, has served on Snowflake’s board of
+    directors since 2015.
+
+    Integrating Observe into Snowflake allows users to proactively monitor their data
+    stack and spot and fix issues 10x faster than before, according to a
+
+    Snowflake blog post
+
+    — a task that has become harder to scale due to the sheer volume of data generated
+    by AI agents.
+
+    The acquisition also creates a unified framework for telemetry data, which is
+    automatically collected, built on Apache Iceberg and OpenTelemetry architectures.
+
+    Techcrunch event
+
+    Join the Disrupt 2026 Waitlist
+
+    Add yourself to the Disrupt 2026 waitlist to be first in line when Early Bird
+    tickets drop. Past Disrupts have brought Google Cloud, Netflix, Microsoft, Box,
+    Phia, a16z, ElevenLabs, Wayve, Hugging Face, Elad Gil, and Vinod Khosla to the
+    stages — part of 250+ industry leaders driving 200+ sessions built to fuel your
+    growth and sharpen your edge. Plus, meet the hundreds of startups innovating across
+    every sector.
+
+    Join the Disrupt 2026 Waitlist
+
+    Add yourself to the Disrupt 2026 waitlist to be first in line when Early Bird
+    tickets drop. Past Disrupts have brought Google Cloud, Netflix, Microsoft, Box,
+    Phia, a16z, ElevenLabs, Wayve, Hugging Face, Elad Gil, and Vinod Khosla to the
+    stages — part of 250+ industry leaders driving 200+ sessions built to fuel your
+    growth and sharpen your edge. Plus, meet the hundreds of startups innovating across
+    every sector.
+
+    San Francisco
+
+    |
+
+    October 13-15, 2026
+
+    W
+
+    AITLIST
+
+    NOW
+
+    Terms of the deal were not disclosed. According to reports, the deal is valued
+    at around
+
+    $1 billion
+
+    , which would make it Snowflake’s largest acquisition to date, surpassing its
+    $800 million purchase in March 2022 of Streamlit, an open source framework that
+    allows developers and data scientists to quickly build and share data applications
+    without needing expertise in front-end development.
+
+    Observe was most recently valued at $750 million as of July 2025, according to
+    the company. TechCrunch has reached out to Snowflake for more information on the
+    deal.
+
+    Last year saw a
+
+    wave of consolidation
+
+    in the data industry as data companies looked to build out their product offerings
+    to make themselves more attractive one-stop-shop partners in the age of AI.
+
+    This deal could be a sign that data company consolidation will continue in 2026.
+    Snowflake has been particularly active, completing and announcing several AI-related
+    acquisitions in 2025, including
+
+    Crunchy Data
+
+    and
+
+    Datavolo
+
+    , and
+
+    Select Star
+
+    , a data governance and metadata management platform that helps organizations
+    understand and trace their data at scale.
+
+    This piece had been updated with a more accurate valuation and funding totals
+    for Observe.
+
+    Topics
+
+    AI
+
+    ,
+
+    data observability
+
+    ,
+
+    Enterprise
+
+    ,
+
+    Enterprise
+
+    ,
+
+    Mergers and Acquisitions
+
+    ,
+
+    observability
+
+    ,
+
+    Observe
+
+    ,
+
+    Snowflake
+
+    ,
+
+    United States
+
+    Rebecca Szkutak
+
+    Senior Reporter, Venture
+
+    Becca is a senior writer at TechCrunch that covers venture capital trends and
+    startups. She previously covered the same beat for Forbes and the Venture Capital
+    Journal.
+
+    You can contact or verify outreach from Becca by emailing
+
+    rebecca.szkutak@techcrunch.com
+
+    .
+
+    View Bio
+
+    Dates
+
+    TBD
+
+    Locations
+
+    TBA
+
+    Plan ahead for the 2026 StrictlyVC events. Hear straight-from-the-source candid
+    insights in on-stage fireside sessions and meet the builders and backers shaping
+    the industry. Join the waitlist to get first access to the lowest-priced tickets
+    and important updates.
+
+    Waitlist Now
+
+    Most Popular
+
+    Digg launches its new Reddit rival to the public
+
+    Sarah Perez
+
+    Anthropic’s new Cowork tool offers Claude Code without the code
+
+    Russell Brandom
+
+    Google’s Gemini to power Apple’s AI features like Siri
+
+    Rebecca Bellan
+
+    Google co-founders may be leaving California
+
+    Anthony Ha
+
+    Google announces a new protocol to facilitate commerce using AI agents
+
+    Ivan Mehta
+
+    I met a lot of weird robots at CES — here are the most memorable
+
+    Lucas Ropek
+
+    The venture firm that ate Silicon Valley just raised another $15 billion
+
+    Connie Loizos'
+  summary: null
+metadata:
+  domain: techcrunch.com
+  og_title: Snowflake announces its intent to buy observability platform Observe |
+    TechCrunch
+  og_description: Snowflake is bolstering its data stack to make the platform better
+    suited to the sheer volume of data produced by AI agents.
+  og_image: https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2215876044.jpg?w=1024
+  og_type: article
+  og_site_name: TechCrunch
+  meta_description: Snowflake is bolstering its data stack to make the platform better
+    suited to the sheer volume of data produced by AI agents.
+  published_time: '2026-01-08T17:00:49+00:00'
