@@ -1,48 +1,102 @@
-extracted_at: "2026-01-15T10:00:00Z"
+extracted_at: "2026-01-21T09:00:00Z"
 source_refs:
-  - source_type: "webpage"
-    source_id: "techcrunch-com_8bb0f0ec1be7"
-    title: "Snowflake announces its intent to buy observability platform Observe | TechCrunch"
-    url: "https://techcrunch.com/2026/01/08/snowflake-announces-its-intent-to-buy-observability-platform-observe/"
+  - source_type: "local"
+    source_id: "local_4ff7abc2c1fe"
+    title: "Vantor Hub 플랫폼 브리핑"
+    url: null
 
 insights:
   - id: "insight-001"
     status: "pending"
-    title: "AI 에이전트 시대의 데이터 관측성(Observability) 중요성 부각"
-    signal: "Snowflake가 AI 에이전트가 생성하는 방대한 데이터량을 처리하기 위해 Observe를 인수. 텔레메트리 데이터(로그, 메트릭, 트레이스)의 통합 관리 필요성 증가"
-    potential_angle: "AI 에이전트 운영 시대에 기업들이 직면하는 데이터 모니터링 과제와 해결 방안 - 왜 기존 관측성 도구로는 부족한가"
+    title: "위성 영상 데이터 플랫폼의 구독 경제(Subscription Economy) 모델 확산"
+    signal: |
+      Vantor Hub가 크레딧 기반 연간 구독 모델 채택. 최소 $10,000부터 시작하여 사용량 등급별 차등 가격 적용.
+      전통적인 일회성 위성 영상 구매 방식에서 연간 구독 + 사용량 기반 과금 방식으로 전환.
+      API 연동 및 OGC 표준 지원으로 기업 시스템과의 통합 활용도를 높임.
+    potential_angle: |
+      우주 기술의 민주화 - 위성 영상이 '클라우드 서비스'가 되는 시대
+      전통적 B2G(정부 대상) 중심에서 B2B/B2C 확장 가능한 플랫폼 비즈니스 모델로의 전환.
+      구독 경제가 우주 산업에 가져오는 변화와 접근성 개선 분석.
     confidence: "high"
-    tags: ["AI", "observability", "data-infrastructure", "enterprise"]
+    tags: ["subscription-model", "satellite-imagery", "space-tech", "pricing-strategy"]
+    source_refs:
+      - source_type: "local"
+        source_id: "local_4ff7abc2c1fe"
+    selected_at: null
+    notes: null
 
   - id: "insight-002"
     status: "pending"
-    title: "데이터 플랫폼 기업들의 통합(Consolidation) 가속화"
-    signal: "2025년 데이터 산업의 통합 물결이 2026년에도 지속. Snowflake는 Crunchy Data, Datavolo, Select Star 등 AI 관련 기업들을 연달아 인수"
-    potential_angle: "AI 시대 one-stop-shop 데이터 플랫폼 경쟁 - 기업들이 통합 플랫폼을 선호하는 이유와 시장 재편 전망"
+    title: "실시간성(Real-time) 위성 데이터의 비즈니스 가치 - FirstLook vs Daily vs Archive"
+    signal: |
+      Vantor Hub가 3가지 시간성(Temporality) 기반 상품 제공: FirstLook(0일, 주요 이슈 지역 집중), Daily(2일 홀드백), Archive(1999년부터).
+      울진 산불 당일 영상 제공, 우크라이나 전쟁 현장 실시간 추적 등 재난/안보 분야 활용.
+      네이버/카카오 지도의 연 1회 업데이트 vs 위성 영상의 수일~수개월 주기 업데이트 비교.
+    potential_angle: |
+      위성 영상의 '신선도'가 만드는 비즈니스 기회 - 실시간 데이터의 차별적 가치
+      재난 관리, 부동산, 안보 등 산업별로 요구되는 '최신성'의 기준과 프리미엄
+      구글 지도 시대에도 위성 영상 플랫폼이 필요한 이유
     confidence: "high"
-    tags: ["M&A", "data-platform", "market-trend", "consolidation"]
+    tags: ["real-time-data", "satellite-imagery", "disaster-management", "data-freshness"]
+    source_refs:
+      - source_type: "local"
+        source_id: "local_4ff7abc2c1fe"
+    selected_at: null
+    notes: null
 
   - id: "insight-003"
     status: "pending"
-    title: "오픈 표준 기반 데이터 아키텍처의 전략적 선택"
-    signal: "Apache Iceberg와 OpenTelemetry 아키텍처 기반의 통합 텔레메트리 데이터 프레임워크 구축"
-    potential_angle: "오픈소스 표준(Apache Iceberg, OpenTelemetry)이 엔터프라이즈 데이터 전략의 핵심이 되는 이유 - 벤더 종속성 탈피와 상호운용성"
+    title: "공간 해상도(Spatial Resolution)의 경제학 - 30cm vs 50cm vs 1m의 비즈니스 임팩트"
+    signal: |
+      Vantor Hub의 위성군이 30cm급(WorldView Legion)부터 50cm(WorldView-1) 등 다양한 해상도 제공.
+      다운로드 비용이 해상도에 따라 큰 격차: 30cm Archive는 $22.50/km²(Tier 1), 1m는 $2.30/km², 2m는 $1.00/km².
+      고해상도일수록 비용이 10배 이상 비싸지만, 활용 사례에 따라 30cm급이 필수인 경우 존재.
+    potential_angle: |
+      '더 선명한 위성 영상'의 가격표 - 해상도와 비즈니스 가치의 상관관계
+      언제 30cm급 고해상도가 필요하고, 언제 2m급으로도 충분한가?
+      해상도 선택이 프로젝트 비용 구조에 미치는 영향 분석
     confidence: "medium"
-    tags: ["open-source", "Apache-Iceberg", "OpenTelemetry", "data-architecture"]
+    tags: ["spatial-resolution", "pricing-economics", "satellite-imagery", "cost-optimization"]
+    source_refs:
+      - source_type: "local"
+        source_id: "local_4ff7abc2c1fe"
+    selected_at: null
+    notes: null
 
   - id: "insight-004"
-    status: "pending"
-    title: "VC 인큐베이션 모델과 전략적 인수의 연결고리"
-    signal: "Sutter Hill Ventures에서 인큐베이션된 Snowflake와 Observe가 결국 합병. Observe CEO가 이미 Snowflake 이사회 멤버였음"
-    potential_angle: "실리콘밸리 VC의 인큐베이션 전략 - 포트폴리오 기업 간 시너지 창출과 전략적 M&A 설계"
+    status: "selected"
+    selected_at: "2026-01-21T09:10:00Z"
+    title: "위성 영상의 21년 아카이브가 만드는 '시계열 데이터(Time-series Data)' 가치"
+    signal: |
+      Vantor Hub가 1999년 IKONOS 위성 이후 21년간 축적된 아카이브 제공.
+      국토연구원의 안양시 토지 이용 변화 분석처럼 장기 시계열 변화 탐지 활용.
+      과거 데이터와 현재 데이터 비교를 통한 트렌드 분석, 환경 변화 추적 가능.
+    potential_angle: |
+      20년 축적된 우주에서 본 지구의 변화 기록 - 위성 아카이브 데이터의 가치
+      도시 확장, 환경 변화, 산림 감소 등 장기 변화 추적의 비즈니스/연구 활용
+      기후 변화, ESG 분석에서 시계열 위성 데이터가 필수 인프라가 되는 이유
     confidence: "medium"
-    tags: ["venture-capital", "startup-ecosystem", "M&A-strategy", "incubation"]
+    tags: ["time-series-data", "satellite-archive", "ESG", "urban-planning"]
+    source_refs:
+      - source_type: "local"
+        source_id: "local_4ff7abc2c1fe"
+    notes: null
 
   - id: "insight-005"
-    status: "selected"
-    selected_at: "2026-01-15T06:35:00Z"
-    title: "10억 달러 규모 데이터 인프라 인수의 시대"
-    signal: "Observe 인수가 약 10억 달러로 Snowflake 역대 최대 규모. 2022년 Streamlit 인수(8억 달러)를 넘어섬"
-    potential_angle: "데이터 인프라 스타트업의 가치 평가 기준 변화 - AI 시대에 10억 달러 이상 가치를 인정받는 조건은 무엇인가"
-    confidence: "medium"
-    tags: ["valuation", "data-infrastructure", "billion-dollar-deals", "startup-exit"]
+    status: "pending"
+    title: "위성 영상 플랫폼의 OGC 표준 채택과 지리공간 데이터 생태계 통합"
+    signal: |
+      Vantor Hub가 WMTS, WMS, WCS, WFS 등 OGC(Open Geospatial Consortium) 국제 표준 프로토콜 지원.
+      Google Earth, ESRI ArcGIS, ENVI, ERDAS 등 기존 GIS 툴과 seamless 통합.
+      API 연동으로 기업 시스템에 위성 영상을 자동으로 삽입하는 워크플로우 구축 가능.
+    potential_angle: |
+      오픈 표준이 만드는 위성 데이터 생태계 - OGC 프로토콜의 전략적 중요성
+      독자 포맷 vs 오픈 표준 전략의 차이, 그리고 플랫폼 경쟁력에 미치는 영향
+      위성 영상이 '또 하나의 레이어'가 되는 지리공간 데이터의 미래
+    confidence: "low"
+    tags: ["OGC-standards", "interoperability", "GIS", "open-standards"]
+    source_refs:
+      - source_type: "local"
+        source_id: "local_4ff7abc2c1fe"
+    selected_at: null
+    notes: "기술적으로 중요하지만 비즈니스 독자에게 다소 전문적일 수 있음. GIS 전문가 대상이라면 적합."
